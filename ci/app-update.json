@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.17.ci.3",
-  "versionCode": 2026120907,
+  "version": "2026.12.21.ci.4",
+  "versionCode": 2026120913,
   "apkUrl": "https://cdn.jsdelivr.net/gh/flyhong666/QSC-Battery@ci-dist/app/QSC-Battery.apk",
-  "changelog": "https://github.com/flyhong666/QSC-Battery/commit/0dc6005c16bfc630883fff462e1294daa438d177",
+  "changelog": "https://github.com/flyhong666/QSC-Battery/commit/988dde0ce0738e3e431b8c89dcf7768e1d28d266",
   "channel": "ci"
 }
